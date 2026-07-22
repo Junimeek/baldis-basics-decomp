@@ -1,3 +1,6 @@
+## Note
+The original decompiles of the game has now been properly restored. I'll keep this repository up in case it ever goes down again, but otherwise please get the decomp from [here](https://pspleaffox.itch.io/baldi-open-source-classic-party) instead.
+
 # Baldi's Basics Classic and Birthday Bash Decompiles
 Recently, the most widely-used decompile of Baldi's Basics Classic was deleted `for some reason`. In response to this, for the sake of preservation I found the unmodified copy that I had saved in my downloads folder and am making it publicly available.
 
